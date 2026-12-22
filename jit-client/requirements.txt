@@ -1,5 +1,2 @@
 requests
-logging
-configparser
 backoff
-argparse
